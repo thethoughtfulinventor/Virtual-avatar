@@ -1,7 +1,7 @@
 import json
 import urllib.request
 
-def ask_ollama(prompt: str, model: str = "qwen3:1.7b", num_ctx: int = 1024) -> str:
+def ask_ollama(prompt: str, model: str = "qwen3:4b", num_ctx: int = 1024) -> str:
     url = "http://localhost:11434/api/generate"
     payload = {
         "model": model,
