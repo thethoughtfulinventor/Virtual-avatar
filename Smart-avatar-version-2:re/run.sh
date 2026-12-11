@@ -16,3 +16,28 @@ fi
 # Activate local environment and launch the engine safely
 source venv/bin/activate
 python3 brain_engine.py
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
